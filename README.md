@@ -15,12 +15,12 @@ Visit my website: **<a href="https://madsondeluna.com" target="_blank" rel="noop
 **Member of the Review Board** (2025 – Ongoing) **@ [IJBM (IF:8.7) - Elsevier](https://www.sciencedirect.com/journal/international-journal-of-biological-macromolecules)**   
 
 <h3 align="left">Education:</h3>
-PhD Student in Bioinformatics (Ongoing) <a href="http://www.pgbioinfo.icb.ufmg.br/"><strong>@ UFMG</strong></a><br>
-MBA in Software Engineering (2026) <a href="https://mbauspesalq.com/cursos/mba-em-engenharia-de-software"><strong>@ USP</strong></a><br>
-PgDip in Data Science & Analytics (2026) <a href="https://especializacao.ccec.puc-rio.br/"><strong>@ PUC</strong></a><br>
-MSc in Genetics & Molecular Biology (2024) <a href="https://www.ufpe.br/ppggbm"><strong>@ UFPE</strong></a><br>
-BSc in Biomedical Sciences (2022) <a href="https://www.ufpe.br/biomedicina-bacharelado-cb"><strong>@ UFPE</strong></a><br>
-Tech in Software Development (2013) <a href="https://www.linkedin.com/company/ete-pe-escola-t%C3%A9cnica-estadual/?originalSubdomain=br"><strong>@ ETEPE</strong></a>
+Doctoral Candidate in Bioinformatics (Ongoing) <a href="http://www.pgbioinfo.icb.ufmg.br/"><strong>@ UFMG</strong></a><br>
+Master of Business Administration (MBA) in Software Engineering (2026) <a href="https://mbauspesalq.com/cursos/mba-em-engenharia-de-software"><strong>@ USP</strong></a><br>
+Postgraduate Diploma (PgDip) in Data Science &amp; Analytics (2026) <a href="https://especializacao.ccec.puc-rio.br/"><strong>@ PUC</strong></a><br>
+Master of Science (MSc) in Genetics &amp; Molecular Biology (2024) <a href="https://www.ufpe.br/ppggbm"><strong>@ UFPE</strong></a><br>
+Bachelor of Science (BSc) in Biomedical Sciences (2022) <a href="https://www.ufpe.br/biomedicina-bacharelado-cb"><strong>@ UFPE</strong></a><br>
+Technical Diploma (Tech) in Software Development (2013) <a href="https://www.linkedin.com/company/ete-pe-escola-t%C3%A9cnica-estadual/?originalSubdomain=br"><strong>@ ETEPE</strong></a>
 
 <!-- 
 <h3 align="left">Languages and Tools:</h3>
