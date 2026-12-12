@@ -20,7 +20,7 @@ Master of Business Administration (MBA) in Software Engineering (2026) <a href="
 Postgraduate Diploma (PgDip) in Data Science &amp; Analytics (2026) <a href="https://especializacao.ccec.puc-rio.br/"><strong>@ PUC</strong></a><br>
 Master of Science (MSc) in Genetics &amp; Molecular Biology (2024) <a href="https://www.ufpe.br/ppggbm"><strong>@ UFPE</strong></a><br>
 Bachelor of Science (BSc) in Biomedical Sciences (2022) <a href="https://www.ufpe.br/biomedicina-bacharelado-cb"><strong>@ UFPE</strong></a><br>
-Technical Diploma (Tech) in Software Development (2013) <a href="https://www.linkedin.com/company/ete-pe-escola-t%C3%A9cnica-estadual/?originalSubdomain=br"><strong>@ ETEPE</strong></a>
+Technical Diploma (TechDip) in Software Development (2013) <a href="https://www.linkedin.com/company/ete-pe-escola-t%C3%A9cnica-estadual/?originalSubdomain=br"><strong>@ ETEPE</strong></a>
 
 <!-- 
 <h3 align="left">Languages and Tools:</h3>
