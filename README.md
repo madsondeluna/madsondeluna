@@ -22,6 +22,6 @@ Master of Science (MSc) in Genetics &amp; Molecular Biology (2024) <a href="http
 Bachelor of Science (BSc) in Biomedical Sciences (2022) <a href="https://www.ufpe.br/biomedicina-bacharelado-cb"><strong>@ UFPE</strong></a><br>
 Technical Diploma (TechDip) in Software Development (2013) <a href="https://www.linkedin.com/company/ete-pe-escola-t%C3%A9cnica-estadual/?originalSubdomain=br"><strong>@ ETEPE</strong></a>
 
-<h3 align="left">Tools I have worked with:</h3>
+<h3 align="left">Technologies I have worked with:</h3>
 
 <img src="https://skillicons.dev/icons?i=py,r,julia,matlab,c,cpp,java,rust,go,perl,js,ts,bash,powershell,pytorch,tensorflow,sklearn,opencv,anaconda,latex,regex,md,nodejs,nestjs,fastapi,flask,django,html,css,bootstrap,tailwind,react,nextjs,vite,postgres,mysql,sqlite,mongodb,redis,supabase,prisma,aws,gcp,azure,cloudflare,vercel,netlify,docker,kubernetes,nginx,git,github,gitlab,githubactions,linux,ubuntu,debian,apple,vscode,visualstudio,pycharm,vim,neovim,notion,obsidian,figma,arduino,raspberrypi&theme=light&perline=12" />
